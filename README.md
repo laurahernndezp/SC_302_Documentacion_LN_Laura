@@ -1,1 +1,8 @@
-# SC_302_Documentacion_LN_Laura
+# SC\_302\_Documentacion\_LN\_Laura
+
+
+
+Esta es mi primera practica con GitHub
+
+
+
